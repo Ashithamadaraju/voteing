@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Voting Registration</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="full-page-container">
+        <h1>National Voting Registration Portal</h1>
+        <form action="/details" method="POST" class="full-form">
+            <label>Full Name (As per Aadhaar):</label>
+            <input type="text" name="fullName" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone No:</label>
+            <input type="text" name="phone" required>
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob" required>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>
